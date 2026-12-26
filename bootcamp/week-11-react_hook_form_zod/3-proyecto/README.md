@@ -1,5 +1,11 @@
 # 📦 Proyecto Semana 11: Sistema de Formularios
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Implementar un sistema completo de formularios para tu dominio asignado, aplicando React Hook Form, Zod y Error Boundaries.

@@ -1,5 +1,11 @@
 # 🏛️ Proyecto Semanal: Modelado de Entidades con TypeScript
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Aplicar los fundamentos de TypeScript para modelar entidades y operaciones básicas de un dominio asignado (biblioteca, farmacia, gimnasio, restaurante, etc.).

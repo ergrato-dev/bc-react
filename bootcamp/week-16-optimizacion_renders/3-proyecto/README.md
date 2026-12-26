@@ -1,5 +1,11 @@
 # 🚀 Proyecto Semana 16: Dashboard Optimizado
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Aplicar todas las técnicas de optimización de renders aprendidas en esta semana (React.memo, useMemo, useCallback) para construir un **Dashboard de alto rendimiento** que maneje grandes cantidades de datos sin problemas de performance.
