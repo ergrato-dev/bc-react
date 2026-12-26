@@ -59,8 +59,18 @@ Como autora figura la empresa que desarrolla la herramienta, no la herramienta:
 | Claude | Anthropic. (2026, 12 de noviembre). *Resumen de teorías del aprendizaje* [Generative AI chat]. Claude. `https://claude.ai/share/...` | (Anthropic, 2026) | Anthropic (2026) |
 | Gemini | Google. (2026, 20 de noviembre). *Ideas para una revisión de literatura* [Generative AI chat]. Gemini. `https://gemini.google.com/share/...` | (Google, 2026) | Google (2026) |
 
-Son ejemplos de formato: pon la fecha, el título, el modelo y el enlace reales de tu conversación. Si no
-puedes compartirla, cita la herramienta de forma general y describe el uso en `USO-IA.md`. Lo que copies literalmente va entre comillas o como cita en bloque.
+Son ejemplos de formato: usa los datos reales de tu conversación.
+
+- **Cuándo se cita**: cuando copias, parafraseas o incorporas contenido de la IA. Si solo la usaste para
+  ideas, esquemas o corrección, basta con declararlo en `USO-IA.md`.
+- **Fecha**: la de la conversación.
+- **Modelo**: escribe el específico si la herramienta lo muestra, no solo la marca. Las respuestas cambian
+  entre versiones.
+- **Enlace**: créalo con la opción "Compartir". Antes revisa que la conversación no tenga datos
+  personales. Si no puedes compartirla, incluye el texto relevante en un apéndice.
+- **Varias conversaciones de la misma empresa y año**: distínguelas con letras, como (OpenAI, 2026a) y
+  (OpenAI, 2026b).
+Lo que copies literalmente va entre comillas o como cita en bloque.
 
 Consulta las reglas completas en el [blog de APA Style](https://apastyle.apa.org/blog/cite-generative-ai-references).
 
