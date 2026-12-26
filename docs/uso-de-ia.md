@@ -3,7 +3,8 @@
 > **Requisito sine qua non:** toda entrega declara si usó inteligencia artificial y cómo la usó. Una
 > entrega sin esa declaración no se evalúa.
 
-La IA está permitida en este bootcamp. Presentar como propio lo que generó una IA es plagio. La
+La IA está permitida en este bootcamp como apoyo a tu aprendizaje, con las herramientas que autorice tu
+institución. Presentar como propio lo que generó una IA es plagio. La
 diferencia entre las dos cosas es la declaración.
 
 ## 📌 Qué entregas
@@ -59,7 +60,7 @@ Como autora figura la empresa que desarrolla la herramienta, no la herramienta:
 | Claude | Anthropic. (2026, 12 de noviembre). *Resumen de teorías del aprendizaje* [Generative AI chat]. Claude. `https://claude.ai/share/...` | (Anthropic, 2026) | Anthropic (2026) |
 | Gemini | Google. (2026, 20 de noviembre). *Ideas para una revisión de literatura* [Generative AI chat]. Gemini. `https://gemini.google.com/share/...` | (Google, 2026) | Google (2026) |
 
-Son ejemplos de formato: usa los datos reales de tu conversación.
+Son ejemplos de formato, no una lista de herramientas autorizadas. Usa los datos reales de tu conversación.
 
 - **Cuándo se cita**: cuando copias, parafraseas o incorporas contenido de la IA. Si solo la usaste para
   ideas, esquemas o corrección, basta con declararlo en `USO-IA.md`.
@@ -90,6 +91,8 @@ Puedes añadir una línea `Co-Authored-By` o `Assisted-by`. Es un complemento: n
 - **Respeta las licencias.** Que una IA te entregue un fragmento no lo libera de su licencia.
 - **Protege la información.** No escribas en una IA contraseñas, claves, datos personales ni
   información reservada de tu institución o de una empresa. Revisa también los prompts que publicas.
+- **No difundas información falsa o sin verificar**, ni uses la IA para vigilar, perfilar o suplantar a
+  otras personas.
 - **Intenta primero.** Úsala para entender y revisar, no para saltarte la práctica.
 
 **La responsabilidad es tuya.** Una IA no es autora ni responde por los errores de la entrega.
@@ -118,11 +121,24 @@ El Reglamento del Aprendiz (Acuerdo 009 de 2024) ya cubre estos casos:
   autoría.
 - **Artículo 9, numeral 4**: prohíbe el plagio en las actividades evaluativas.
 
-Las faltas siguen el procedimiento de ese reglamento. También aplica la política institucional de gestión
-de IA (GTI-POL-001).
+Las faltas siguen el procedimiento de ese reglamento.
 
-Marco nacional: la Ley 1581 de 2012 protege los datos personales, también los que escribes en una IA, y
-el CONPES 4144 de 2025 define la política nacional de inteligencia artificial.
+También te obliga la **Política de Gestión de Inteligencia Artificial** del SENA (GTI-POL-001 V01, vigente
+desde junio de 2026). Sus lineamientos para aprendices, en resumen:
+
+- Usar la IA como apoyo, sin depender por completo de sus resultados.
+- Validar la información generada antes de usarla en una actividad.
+- No presentar como propio un contenido generado por IA sin la debida referencia.
+- No ingresar datos personales ni información sensible o institucional en herramientas no autorizadas.
+- **Usar únicamente herramientas de IA permitidas o recomendadas por el SENA.** Si no sabes cuáles son,
+  pregunta a tu instructor antes de empezar.
+- Evitar el plagio, el fraude académico y la desinformación.
+- Respetar los derechos de autor y la propiedad industrial.
+- Cumplir las reglas de tu instructor y de tu programa de formación.
+
+Marco nacional: Ley 1581 de 2012 (datos personales), Circular Externa 002 de 2024 de la Superintendencia
+de Industria y Comercio (datos personales en sistemas de IA), Ley 23 de 1982 (derechos de autor) y CONPES
+4144 de 2025 (política nacional de IA).
 
 Si estudias en otra institución, rigen su reglamento y sus lineamientos sobre IA. Si son más estrictos
 que esta política, prevalecen.

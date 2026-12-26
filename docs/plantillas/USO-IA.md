@@ -31,6 +31,7 @@
 
 - [ ] Declaré todos los usos de IA de esta entrega.
 - [ ] Validé cada resultado y puedo explicarlo y modificarlo.
+- [ ] Usé herramientas permitidas por mi institución.
 - [ ] No compartí con la IA datos personales, credenciales ni información reservada.
 
 <!-- EJEMPLO de un uso bien declarado (bórralo antes de entregar):
