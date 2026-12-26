@@ -70,6 +70,7 @@ Son ejemplos de formato: usa los datos reales de tu conversación.
   personales. Si no puedes compartirla, incluye el texto relevante en un apéndice.
 - **Varias conversaciones de la misma empresa y año**: distínguelas con letras, como (OpenAI, 2026a) y
   (OpenAI, 2026b).
+
 Lo que copies literalmente va entre comillas o como cita en bloque.
 
 Consulta las reglas completas en el [blog de APA Style](https://apastyle.apa.org/blog/cite-generative-ai-references).
