@@ -120,6 +120,9 @@ El Reglamento del Aprendiz (Acuerdo 009 de 2024) ya cubre estos casos:
 Las faltas siguen el procedimiento de ese reglamento. También aplica la política institucional de gestión
 de IA (GTI-POL-001).
 
+Marco nacional: la Ley 1581 de 2012 protege los datos personales, también los que escribes en una IA, y
+el CONPES 4144 de 2025 define la política nacional de inteligencia artificial.
+
 Si estudias en otra institución, rigen su reglamento y sus lineamientos sobre IA. Si son más estrictos
 que esta política, prevalecen.
 
